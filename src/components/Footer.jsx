@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Ticket, Heart } from 'lucide-react';
+import { Ticket } from 'lucide-react';
 
 export default function Footer() {
   return (
@@ -33,11 +33,6 @@ export default function Footer() {
               <span className="block text-sm text-gray-500">Instant Booking & Cancellation</span>
             </div>
           </div>
-        </div>
-        <div className="mt-8 pt-6 border-t border-gray-100 text-center">
-          <p className="text-sm text-gray-400 flex items-center justify-center gap-1">
-            Built with <Heart className="w-3.5 h-3.5 text-red-400 fill-red-400" /> by Linemate Team &copy; {new Date().getFullYear()}
-          </p>
         </div>
       </div>
     </footer>

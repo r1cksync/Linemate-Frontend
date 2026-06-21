@@ -2,6 +2,15 @@
 
 Event Booking System — React frontend with AI-powered event discovery.
 
+## 🔗 Links
+
+| Resource | URL |
+|---|---|
+| **Deployed Frontend** | [https://frontend-six-delta-72.vercel.app](https://frontend-six-delta-72.vercel.app) |
+| **Deployed Backend** | [https://backend-chi-ebon-95.vercel.app](https://backend-chi-ebon-95.vercel.app) |
+| **Frontend GitHub Repo** | [github.com/r1cksync/Linemate-Frontend](https://github.com/r1cksync/Linemate-Frontend) |
+| **Backend GitHub Repo** | [github.com/r1cksync/Linemate-Backend](https://github.com/r1cksync/Linemate-Backend) |
+
 ## Tech Stack
 
 - **Framework**: React 18 (Vite)
